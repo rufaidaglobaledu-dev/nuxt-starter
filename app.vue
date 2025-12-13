@@ -1,12 +1,12 @@
 <script setup>
 useHead({
   htmlAttrs: { lang: "en-US" },
-  title: "Nuxt Starter",
+  title: "Rufaida Global Education - Study Abroad Consultancy for Bangladeshi Students",
   meta: [
     {
       name: "description",
       content:
-        "Nuxt Starter is a minimal template created for quick landing pages, built with Nuxt and Tailwind CSS.",
+        "Rufaida Global Education helps Bangladeshi students achieve their dreams of studying abroad. Expert guidance for USA, UK, Canada, Australia admissions, scholarships, and visa support.",
     },
   ],
   bodyAttrs: {

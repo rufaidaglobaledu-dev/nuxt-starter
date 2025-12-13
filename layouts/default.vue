@@ -1,5 +1,6 @@
 <template>
   <Navbar></Navbar>
-  <slot></slot>
-  <Footer></Footer>
+  <main>
+    <slot></slot>
+  </main>
 </template>
